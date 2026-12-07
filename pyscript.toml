@@ -1,0 +1,10 @@
+# arquivos Python copiados para o sistema de arquivos do Pyodide (origem = destino)
+
+[files]
+"./py/util.py" = "./util.py"
+"./py/rc.py" = "./rc.py"
+"./py/calculus.py" = "./calculus.py"
+"./py/analysis.py" = "./analysis.py"
+"./py/plots.py" = "./plots.py"
+"./py/ui.py" = "./ui.py"
+"./py/circuit.py" = "./circuit.py"
