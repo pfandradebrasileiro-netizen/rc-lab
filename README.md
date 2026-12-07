@@ -1,7 +1,6 @@
 # Laboratório do circuito RC
 
-Mesmo HTML e CSS da versão original; toda a lógica em Python, executada no navegador via PyScript (Pyodide).
-Removidas as seções **Fórmulas** e **Resultados**. Chart.js e KaTeX não são mais usados: os gráficos são SVG gerados em Python.
+Lógica em Python, executada no navegador via PyScript (Pyodide).
 
 ## Árvore
 
